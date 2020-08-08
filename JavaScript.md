@@ -51,7 +51,9 @@ https://www.youtube.com/watch?v=DloHqUfPbJc
 
 Repos to look at.
 Search for Coding for train guy > for Snippet 
-Search for chrome Extension for any kind of Ref .
+Search for chrome Extension for any kind of Reference
+Samples. 
+https://github.com/orbitbot/chrome-extensions-examples
 
 
 
