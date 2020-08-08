@@ -5,6 +5,44 @@ Welcome to the shunyaOnBoardingTest wiki!
 JSSnippet > 1
 
 ***
-* Write a js function, that creates a HTML element and inserts in the DoM. All the attributes of this html element is coming from a JSOn config file hosted on github
+* Write a js Snippet, 
+> That runs like a snippet on a chrome browser.
+> Makes an onInstall entry in local storage with Key Pair Value. [ Entire Application life cycle, like updates, etc. ]
+> Loads a js file hosted 
+                        on GitHub
+                        on the local system
+>Talkes to the script file.
 
+***
+
+jsScript > 2
+
+***
+>Reads a json
+> >A shortCut Key enabling function, which reads shortcuts from an external JSON [LocalStorage / client storage / HTTP storage ] and implements it in chrome on run time. It also overrides systems shortcuts.
+>Json will listen to all events in the window browser.
+> That creates an HTML element and inserts it into the active DoM. Updates a local register of the element in the local storage.
+
+>Takes Input from user in that element.
+> fetch the request from the registered URL.
+
+
+
+***
+Challenges. How to request extra permissions needed.
+No Dependencies.
+Compatibility with other browsers will be an extra advantage
+
+
+
+
+
+
+
+Reference Links.
 https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements
+https://github.com/mdn/web-components-examples
+https://www.youtube.com/watch?reload=9&v=MQ_OKpRVoyg&t=124s
+https://developer.mozilla.org/en-US/docs/Web/API/File/Using_files_from_web_applications#Example_Using_object_URLs_to_display_images
+
+
