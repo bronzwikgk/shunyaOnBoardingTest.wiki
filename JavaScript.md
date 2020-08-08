@@ -46,11 +46,12 @@ https://www.youtube.com/watch?reload=9&v=MQ_OKpRVoyg&t=124s
 https://developer.mozilla.org/en-US/docs/Web/API/File/Using_files_from_web_applications#Example_Using_object_URLs_to_display_images
 https://developer.chrome.com/extensions/webRequest
 https://developer.mozilla.org/en-US/docs/Web/API/WindowEventHandlers
-
 https://www.youtube.com/watch?v=XSfTz9SZjTM
+https://www.youtube.com/watch?v=DloHqUfPbJc
 
 Repos to look at.
-https://www.youtube.com/watch?v=DloHqUfPbJc
+Search for Coding for train guy > for Snippet 
+Search for chrome Extension for any kind of Ref .
 
 
 
