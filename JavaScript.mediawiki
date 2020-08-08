@@ -49,12 +49,15 @@ https://developer.mozilla.org/en-US/docs/Web/API/WindowEventHandlers
 https://www.youtube.com/watch?v=XSfTz9SZjTM
 https://www.youtube.com/watch?v=DloHqUfPbJc
 https://codepen.io/bradtraversy/pen/OrmKWZ
+https://60devs.com/hot-reloading-for-chrome-extensions.html
 
 Repos to look at.
 Search for Coding for train guy > for Snippet 
 Search for chrome Extension for any kind of Reference
 Samples. 
 https://github.com/orbitbot/chrome-extensions-examples
+
+
 
 
 
