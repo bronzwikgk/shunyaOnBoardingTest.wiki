@@ -50,6 +50,9 @@ https://www.youtube.com/watch?v=XSfTz9SZjTM
 https://www.youtube.com/watch?v=DloHqUfPbJc
 https://codepen.io/bradtraversy/pen/OrmKWZ
 https://60devs.com/hot-reloading-for-chrome-extensions.html
+https://www.youtube.com/watch?reload=9&v=0NkfCi-hKCc
+
+
 
 Repos to look at.
 Search for Coding for train guy > for Snippet 
