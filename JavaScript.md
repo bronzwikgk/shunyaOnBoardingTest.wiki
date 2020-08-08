@@ -23,8 +23,8 @@ jsScript > 2
 >Json will listen to all events in the window browser.
 > That creates an HTML element and inserts it into the active DoM. Updates a local register of the element in the local storage.
 
->Takes Input from user in that element.
-> fetch the request from the registered URL.
+>Takes Input from users in that element.
+> fetch the request from the registered URL. [ It works similarly to Github Search, just that it filter's result from a JSON Object ]
 
 
 
@@ -44,5 +44,14 @@ https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_element
 https://github.com/mdn/web-components-examples
 https://www.youtube.com/watch?reload=9&v=MQ_OKpRVoyg&t=124s
 https://developer.mozilla.org/en-US/docs/Web/API/File/Using_files_from_web_applications#Example_Using_object_URLs_to_display_images
+https://developer.chrome.com/extensions/webRequest
+https://developer.mozilla.org/en-US/docs/Web/API/WindowEventHandlers
+
+https://www.youtube.com/watch?v=XSfTz9SZjTM
+
+Repos to look at.
+
+
+
 
 
