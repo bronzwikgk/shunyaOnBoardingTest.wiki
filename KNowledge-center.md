@@ -1,1 +1,0 @@
-https://chrisnager.github.io/cursors/
