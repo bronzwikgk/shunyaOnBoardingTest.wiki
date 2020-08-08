@@ -51,7 +51,7 @@ https://www.youtube.com/watch?v=DloHqUfPbJc
 https://codepen.io/bradtraversy/pen/OrmKWZ
 https://60devs.com/hot-reloading-for-chrome-extensions.html
 https://www.youtube.com/watch?reload=9&v=0NkfCi-hKCc
-
+https://blittle.github.io/chrome-dev-tools/basics/chrome-pages.html
 
 
 Repos to look at.
