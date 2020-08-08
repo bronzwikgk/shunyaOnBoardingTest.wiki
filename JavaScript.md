@@ -48,6 +48,7 @@ https://developer.chrome.com/extensions/webRequest
 https://developer.mozilla.org/en-US/docs/Web/API/WindowEventHandlers
 https://www.youtube.com/watch?v=XSfTz9SZjTM
 https://www.youtube.com/watch?v=DloHqUfPbJc
+https://codepen.io/bradtraversy/pen/OrmKWZ
 
 Repos to look at.
 Search for Coding for train guy > for Snippet 
