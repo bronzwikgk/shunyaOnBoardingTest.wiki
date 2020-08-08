@@ -33,4 +33,7 @@ https://lokeshdhakar.com/projects/color-stacks/?graySteps=5&grayCast=0&grayLumaS
 https://developer.mozilla.org/en-US/docs/Web/API/Window/getComputedStyle
 
 
+https://www.youtube.com/watch?v=7Q17ubqLfaM
+
+
 
