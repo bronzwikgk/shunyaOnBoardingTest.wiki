@@ -60,6 +60,8 @@ Search for chrome Extension for any kind of Reference
 Samples. 
 https://github.com/orbitbot/chrome-extensions-examples
 
+http://caiorss.github.io/bookmarklets.html
+
 
 
 
